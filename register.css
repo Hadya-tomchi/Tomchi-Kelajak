@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#061a14;
+
+}
+
+
+
+.box{
+
+    width:390px;
+    padding:45px;
+    background:#0b2b22;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 0 40px rgba(0,255,150,0.15);
+
+}
+
+
+
+h1{
+
+    color:white;
+    margin-bottom:25px;
+    font-size:27px;
+
+}
+
+
+
+input{
+
+    width:100%;
+    padding:14px;
+    margin:9px 0;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:#123d31;
+    color:white;
+    font-size:15px;
+
+}
+
+
+
+input::placeholder{
+
+    color:#b8cfc7;
+
+}
+
+
+
+input:focus{
+
+    box-shadow:0 0 10px #00d084;
+
+}
+
+
+
+.password-box{
+
+    position:relative;
+
+}
+
+
+
+.password-box input{
+
+    padding-right:45px;
+
+}
+
+
+
+.password-box span{
+
+    position:absolute;
+    right:15px;
+    top:23px;
+    cursor:pointer;
+    font-size:18px;
+
+}
+
+
+
+button{
+
+    width:100%;
+    padding:14px;
+    margin-top:20px;
+    border:none;
+    border-radius:12px;
+    background:#00d084;
+    color:#061a14;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+    background:#00ff9d;
+
+}
+
+
+
+p{
+
+    color:white;
+    margin-top:20px;
+
+}
+
+
+
+a{
+
+    color:#00d084;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+
+
+a:hover{
+
+    text-decoration:underline;
+
+}
+@media (max-width:768px){
+
+    .box{
+
+        width:90%;
+        padding:30px;
+
+    }
+
+
+    h1{
+
+        font-size:24px;
+
+    }
+
+
+    input{
+
+        padding:12px;
+
+    }
+
+
+    button{
+
+        font-size:15px;
+
+    }
+
+}

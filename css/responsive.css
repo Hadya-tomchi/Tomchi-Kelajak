@@ -1,0 +1,43 @@
+@media(max-width:991px){
+
+    .usage-wrapper{
+
+        flex-direction:column;
+
+    }
+
+}
+@media(max-width:991px){
+
+.advantages-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:991px){
+
+.risks-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:991px){
+
+.footer-grid{
+
+grid-template-columns:1fr;
+text-align:center;
+
+}
+
+.footer-logo{
+
+margin:auto auto 20px;
+
+}
+
+}

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ro'yxatdan o'tish</title>
+
+<link rel="stylesheet" href="register.css">
+
+</head>
+
+
+<body>
+
+
+<div class="box">
+
+
+<h1>Ro'yxatdan o'tish</h1>
+
+
+<input id="ism" type="text" placeholder="Ism">
+
+
+<input id="familiya" type="text" placeholder="Familiya">
+
+
+<input id="telefon" type="tel" placeholder="Telefon raqam">
+
+
+<input id="email" type="email" placeholder="Email">
+
+
+<div class="password-box">
+
+<input id="parol" type="password" placeholder="Parol yarating">
+
+
+<span onclick="showPassword()">👁</span>
+
+
+</div>
+
+
+
+<button onclick="royxatdanOtish()">
+
+Ro'yxatdan o'tish
+
+</button>
+
+
+
+<p>
+
+Hisobingiz bormi?
+
+<a href="login.html">
+
+Kirish
+
+</a>
+
+</p>
+
+
+</div>
+
+
+
+<script>
+
+
+function showPassword(){
+
+
+let p = document.getElementById("parol");
+
+
+if(p.type === "password"){
+
+p.type="text";
+
+}
+
+else{
+
+p.type="password";
+
+}
+
+
+}
+
+
+
+function royxatdanOtish(){
+
+
+
+let ism = document.getElementById("ism").value;
+
+let familiya = document.getElementById("familiya").value;
+
+let telefon = document.getElementById("telefon").value;
+
+let email = document.getElementById("email").value;
+
+let parol = document.getElementById("parol").value;
+
+
+
+if(ism==""){
+
+alert("Iltimos ismni kiriting");
+
+return;
+
+}
+
+
+if(familiya==""){
+
+alert("Iltimos familiyani kiriting");
+
+return;
+
+}
+
+
+if(telefon==""){
+
+alert("Iltimos telefon raqamni kiriting");
+
+return;
+
+}
+
+
+if(email==""){
+
+alert("Iltimos emailni kiriting");
+
+return;
+
+}
+
+
+if(parol==""){
+
+alert("Iltimos parolni kiriting");
+
+return;
+
+}
+
+
+
+
+localStorage.setItem("ism",ism);
+
+localStorage.setItem("familiya",familiya);
+
+localStorage.setItem("telefon",telefon);
+
+localStorage.setItem("email",email);
+
+localStorage.setItem("parol",parol);
+
+
+
+alert("✅ Siz muvaffaqiyatli ro'yxatdan o'tdingiz");
+
+
+window.location.href="login.html";
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
